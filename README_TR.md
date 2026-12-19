@@ -1,68 +1,46 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-    <img alt="Emir Ghasemi — Robotik, Bilgisayarlı Görü, Gömülü ve Ağ Sistemleri" src="assets/hero-dark.svg" width="100%" />
-  </picture>
+  <img src="assets/overture.png" alt="Emir Ghasemi — Yazılım ve Robotik Mühendisliği" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://emirezio.github.io/CV/"><img alt="İnteraktif CV" src="https://img.shields.io/badge/INTERAKTIF_CV-CANLI-E8924F?style=flat-square&amp;labelColor=161B22" /></a>
-  <a href="https://www.linkedin.com/in/emir-ghasemi-93b742416/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-BA%C4%9ELAN-38BDF8?style=flat-square&amp;labelColor=161B22" /></a>
-  <a href="mailto:emir.ghasemi1524@gmail.com"><img alt="E-posta" src="https://img.shields.io/badge/E--POSTA-%C4%B0LET%C4%B0%C5%9E%C4%B0M-E5E7EB?style=flat-square&amp;labelColor=161B22" /></a>
-  <a href="README.md"><img alt="English" src="https://img.shields.io/badge/D%C4%B0L-ENGLISH-9CA3AF?style=flat-square&amp;labelColor=161B22" /></a>
+  <a href="https://emirezio.github.io/CV/">Özgeçmiş (CV)</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/emir-ghasemi-93b742416/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:emir.ghasemi1524@gmail.com">E-posta</a>
+  &nbsp;·&nbsp;
+  <a href="README.md">English</a>
 </p>
 
 ---
 
-Ben **Emir Ghasemi** — Karabük Üniversitesi’nde **Yazılım Mühendisliği** öğrencisi, **2 kez robotik şampiyonu** ve girişimci bakış açısına sahip bir sistem mühendisiyim. Çalışmalarımda hep aynı sorunun izini sürüyorum: **bir makine dünyayı nasıl algılar, bir sinyali nasıl yönlendirir ve ne zaman harekete geçeceğini nasıl anlar?**
+Ben **Emir Ghasemi**; Karabük Üniversitesi’nde Yazılım Mühendisliği öğrencisi ve iki kez robotik şampiyonu. Makineler üzerine hep aynı soruya dönüyorum. **Bir makine dünyayı nasıl algılar, bir sinyali nasıl taşır ve ne zaman harekete geçeceğini nasıl anlar?**
 
-Üretim alanım **bakır yollar ve gerçek zamanlı gömülü yazılımdan**, **endüstriyel bilgisayarlı görü, özel yerel ağ protokolleri ve şirket ölçeğinde ağ altyapılarına** kadar uzanıyor.
+<img src="assets/tr_I.svg" alt="I — Görme" width="100%" />
 
-### Seçilmiş Sistemler ve Girişimler
+Bilgisayarlı görü çalışmalarımda orkestranın şefi **Python**. OpenCV, PyTorch, ONNX Runtime ve görsel dil modelleriyle geliştirdiğim **VerimGöz**, endüstriyel kamera görüntülerini masa bazlı bölgelere ayırarak aktif çalışma süresi, mola aralıkları ve operasyonel verimlilik üzerine nesnel raporlar üretiyor.
 
-| Sistem | Alan | Ne Yapar? | Durum |
-| :--- | :--- | :--- | :--- |
-| **[Fist-Bump](https://github.com/emirezio/fist-bump)** | Bilgisayarlı Görü · LAN | OpenCV, MediaPipe, UDP keşif ve TCP aktarımı ile yerel ağdaki bilgisayarlar arasında el hareketiyle ekran görüntüsü/dosya paylaşımı — sıfırdan kurulan özel DORA veri akışı mimarisi üzerinde. | `Açık Kaynak` |
-| **VerimGöz** | Yapay Zeka · VLM | Fabrika kamera akışlarını masa bazlı bölgelere ayıran; sigara tespiti, aktif çalışma süresi ve masadan ayrılma metrikleriyle verimlilik raporu üreten Python, PyTorch &amp; ONNX Runtime hattı. | `Üretimde` |
-| **VsPbNm** | Ağ Sistemleri | Otomatik `Hysteria2` bant genişliği kalibrasyonu ve mevcut kullanıcıları koparmadan yeni istemci atayan kesintisiz bekleme havuzu sunan `sing-box` &amp; VPN kontrol düzlemi. | `Üretimde` |
-| **Motolink Grubu** | Girişim · Ürün | **5 ildeki** en büyük bayilerle kredi kartsız taksitli satış, özgün 360° çekim, motor/egzoz ses kaydı ve 22 maddelik saha test verileri sunan motosiklet pazaryeri; niş SEO’da Digikala’nın önüne geçti ve Benelli Grubu ile doğrudan görüşmelerde övgü aldı. | `Büyük Geri Dönüş` |
+<img src="assets/tr_II.svg" alt="II — Bakır" width="100%" />
 
----
+Gerçek zamanlı gömülü yazılımları ve **RTOS / ROS** kontrolünü **C++** ile yazıyor, **SolidWorks** ve **FreeCAD** ile mekanik tasarlıyor, **KiCad** ile şema çizip baskı devre kartı tasarlıyorum. Aynı sinyalin izini önce kodda, sonra kartın üzerindeki bakır yolda sürebilmeyi seviyorum. Bu yaklaşım **Tahran Üniversitesi 5. Ulusal Öğrenci RobotiCup Şampiyonası** *(2018/2019)* ve **İl İşlevsel Robot Şampiyonası**’nda *(2020)* birincilik getirdi.
 
-### Mühendislik Yığını
+<img src="assets/tr_III.svg" alt="III — Mesafe" width="100%" />
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
-    <img alt="Mühendislik Yığını — Yapay Zeka Görü, Robotik, PCB Donanım, Ağ Altyapısı" src="assets/stack-dark.svg" width="100%" />
-  </picture>
-</p>
+Tebriz’deki **Rizkaran Co.** stajımda endüstriyel üretim tesislerinin ağ altyapısını planladım ve sahada kurdum. Sonrasında otomatik `Hysteria2` kalibrasyonlu ve kesintisiz bekleme havuzlu `sing-box` kontrol düzlemi **VsPbNm**’yi geliştirdim. Deneyebileceğin açık kaynaklı bir çalışmam olan **[Fist-Bump](https://github.com/emirezio/fist-bump)** ile bir bilgisayarın kamerasına elini kapatıp diğerinde açarak yerel ağ üzerinden ekran görüntüsü aktarabilirsin; MediaPipe, UDP keşif, TCP aktarımı ve sıfırdan kurulan özel **DORA** mimarisi üzerinde çalışıyor.
 
----
+<img src="assets/tr_IV.svg" alt="IV — Eserler ve Başarılar" width="100%" />
 
-### Doğrulanmış Başarılar ve Belgeler
+Araştırma ve derslerin dışında, beş ilin en büyük bayilerini bir araya getiren online motosiklet pazaryeri **Motolink Grubu**’nu *(2022–2024)* kurdum. Kredi kartsız taksitli satış, özgün 360° fotoğraf çekimi, gerçek motor/egzoz ses kayıtları ve 22 maddelik saha testleriyle niş aramalarda Digikala’nın önüne geçti; Çinli Benelli Grubu ile doğrudan görüşmelerde övgü aldı. Şimdi daha büyük bir dönüş için hazırlık aşamasında.
 
-| Yıl | Başarı / Belge | Kurum |
-| :--- | :--- | :--- |
-| **2026 — Günümüz** | Yazılım Mühendisliği Lisans | Karabük Üniversitesi, Türkiye |
-| **2022 — 2023** | Endüstriyel Ağ Altyapısı Stajyeri | Rizkaran Co., Tebriz |
-| **2022** | 3.’lük — 8. Harezmi Gençlik Festivali *(Programlama)* | Tebriz 4. Bölge Eğitim Müdürlüğü |
-| **2022** | Python Programlama Sertifikası — **100 / 100** *(40 saat)* | ACECR, Doğu Azerbaycan Şubesi |
-| **2020** | 1.’lik — İl İşlevsel Robot Şampiyonası | İl Şampiyonası |
-| **2018 / 2019** | 1.’lik — 5. Ulusal Öğrenci RobotiCup Şampiyonası | Tahran Üniversitesi |
-
-<sub>Resmî tercümeli belgeler ve kapsamlı zaman çizelgesi <a href="https://emirezio.github.io/CV/"><b>İnteraktif CV</b></a> sayfamda yer alıyor.</sub>
+- **2026 — Günümüz** &nbsp;·&nbsp; Yazılım Mühendisliği Lisans, Karabük Üniversitesi
+- **2022** &nbsp;·&nbsp; 3.’lük, 8. Harezmi Gençlik Festivali *(Programlama, Tebriz 4. Bölge)*
+- **2022** &nbsp;·&nbsp; Python Programlama Sertifikası — **100 / 100**, ACECR Doğu Azerbaycan *(40 saat)*
+- **2020** &nbsp;·&nbsp; 1.’lik, İl İşlevsel Robot Şampiyonası
+- **2018 / 2019** &nbsp;·&nbsp; 1.’lik, 5. Ulusal Öğrenci RobotiCup Şampiyonası, Tahran Üniversitesi
 
 ---
 
-**Diller** &nbsp;·&nbsp; Azerbaycan Türkçesi *(Anadil)* &nbsp;·&nbsp; Türkçe *(Anadil / İleri)* &nbsp;·&nbsp; Farsça *(Akıcı)* &nbsp;·&nbsp; İngilizce *(Teknik İleri)*
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
-    <img alt="Emir Ghasemi — Donanımdan Zekaya" src="assets/footer-dark.svg" width="100%" />
-  </picture>
-</p>
+<sub>
+  Azerbaycan Türkçesi <i>(Anadil)</i> &nbsp;·&nbsp; Türkçe <i>(Anadil / İleri)</i> &nbsp;·&nbsp; Farsça <i>(Akıcı)</i> &nbsp;·&nbsp; İngilizce <i>(Teknik İleri)</i><br />
+  Tüm eserler, disiplinler ve adalet bakanlığı onaylı tercümeler <a href="https://emirezio.github.io/CV/"><b>İnteraktif Özgeçmiş (CV)</b></a> sayfamda yer alıyor.
+</sub>
